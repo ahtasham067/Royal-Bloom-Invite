@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg-dark: #1A1008;
+  --color-gold-primary: #C9A84C;
+  --color-gold-highlight: #F0D080;
+  --color-gold-dark: #8B6914;
+  --color-ivory: #FAF3E0;
+  --color-blush-rose: #E8C4B8;
+  --color-card-bg: #FDF6E3;
+  --color-ornament-green: #2D4A3E;
+
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Raleway', sans-serif;
+}
+
+@theme inline {
+  --color-bg-dark: var(--color-bg-dark);
+  --color-gold-primary: var(--color-gold-primary);
+  --color-gold-highlight: var(--color-gold-highlight);
+  --color-gold-dark: var(--color-gold-dark);
+  --color-ivory: var(--color-ivory);
+  --color-blush-rose: var(--color-blush-rose);
+  --color-card-bg: var(--color-card-bg);
+  --color-ornament-green: var(--color-ornament-green);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+@keyframes floatDown {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; filter: drop-shadow(0 0 10px rgba(240, 208, 128, 0.4)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 25px rgba(240, 208, 128, 0.8)); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-float { animation: floatDown linear infinite; }
+.animate-twinkle { animation: twinkle ease-in-out infinite; }
+.animate-pulse-glow { animation: pulseGlow 3s ease-in-out infinite; }
+
+.texture-overlay {
+  background-image: url('/images/card-texture.png');
+  background-blend-mode: multiply;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.ceiling-bg {
+  background-image: url('/images/mughal-ceiling.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-dark);
+  color: var(--color-ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
