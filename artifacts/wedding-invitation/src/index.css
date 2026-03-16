@@ -1,14 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-bg-dark: #1A1008;
-  --color-gold-primary: #C9A84C;
-  --color-gold-highlight: #F0D080;
-  --color-gold-dark: #8B6914;
-  --color-ivory: #FAF3E0;
-  --color-blush-rose: #E8C4B8;
-  --color-card-bg: #FDF6E3;
-  --color-ornament-green: #2D4A3E;
+  --color-bg-dark: #091510;
+  --color-green-royal: #1A4731;
+  --color-green-emerald: #2D6A4F;
+  --color-green-light: #4A8B6F;
+  --color-gold-primary: #D4AF6A;
+  --color-gold-highlight: #EDD890;
+  --color-gold-dark: #9B7F3C;
+  --color-ivory: #F5F0E8;
+  --color-sage: #A8C5B5;
+  --color-card-bg: #F5F0E8;
+  --color-ornament-green: #1A4731;
 
   --font-display: 'Cormorant Garamond', serif;
   --font-body: 'Raleway', sans-serif;
@@ -16,11 +19,14 @@
 
 @theme inline {
   --color-bg-dark: var(--color-bg-dark);
+  --color-green-royal: var(--color-green-royal);
+  --color-green-emerald: var(--color-green-emerald);
+  --color-green-light: var(--color-green-light);
   --color-gold-primary: var(--color-gold-primary);
   --color-gold-highlight: var(--color-gold-highlight);
   --color-gold-dark: var(--color-gold-dark);
   --color-ivory: var(--color-ivory);
-  --color-blush-rose: var(--color-blush-rose);
+  --color-sage: var(--color-sage);
   --color-card-bg: var(--color-card-bg);
   --color-ornament-green: var(--color-ornament-green);
   --font-display: var(--font-display);
@@ -29,8 +35,8 @@
 
 @keyframes floatDown {
   0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
-  10% { opacity: 0.8; }
-  90% { opacity: 0.8; }
+  10% { opacity: 0.7; }
+  90% { opacity: 0.7; }
   100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
 }
 
@@ -40,13 +46,18 @@
 }
 
 @keyframes pulseGlow {
-  0%, 100% { opacity: 0.6; filter: drop-shadow(0 0 10px rgba(240, 208, 128, 0.4)); }
-  50% { opacity: 1; filter: drop-shadow(0 0 25px rgba(240, 208, 128, 0.8)); }
+  0%, 100% { opacity: 0.5; filter: drop-shadow(0 0 10px rgba(212,175,106,0.3)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 28px rgba(212,175,106,0.7)); }
 }
 
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
 }
 
 .animate-float { animation: floatDown linear infinite; }
@@ -64,7 +75,7 @@
   background-image: url('/images/mughal-ceiling.png');
   background-size: cover;
   background-position: center;
-  opacity: 0.1;
+  opacity: 0.12;
   pointer-events: none;
 }
 
