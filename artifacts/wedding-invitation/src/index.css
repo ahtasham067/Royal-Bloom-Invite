@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-bg-dark: #0F0306;
-  --color-maroon-deep: #6B0F1A;
-  --color-maroon-rich: #8B1A2E;
-  --color-burgundy: #A52040;
-  --color-gold-primary: #C9A84C;
-  --color-gold-highlight: #F0D080;
-  --color-gold-dark: #8B6914;
-  --color-champagne: #F5E6C8;
-  --color-ivory: #FDF6E8;
-  --color-card-bg: #FDF6E8;
-  --color-ornament-maroon: #6B0F1A;
+  --color-bg-dark: #091510;
+  --color-green-royal: #1A4731;
+  --color-green-emerald: #2D6A4F;
+  --color-green-light: #4A8B6F;
+  --color-gold-primary: #D4AF6A;
+  --color-gold-highlight: #EDD890;
+  --color-gold-dark: #9B7F3C;
+  --color-ivory: #F5F0E8;
+  --color-sage: #A8C5B5;
+  --color-card-bg: #F5F0E8;
+  --color-ornament-green: #1A4731;
 
   --font-display: 'Cormorant Garamond', serif;
   --font-body: 'Raleway', sans-serif;
@@ -19,24 +19,24 @@
 
 @theme inline {
   --color-bg-dark: var(--color-bg-dark);
-  --color-maroon-deep: var(--color-maroon-deep);
-  --color-maroon-rich: var(--color-maroon-rich);
-  --color-burgundy: var(--color-burgundy);
+  --color-green-royal: var(--color-green-royal);
+  --color-green-emerald: var(--color-green-emerald);
+  --color-green-light: var(--color-green-light);
   --color-gold-primary: var(--color-gold-primary);
   --color-gold-highlight: var(--color-gold-highlight);
   --color-gold-dark: var(--color-gold-dark);
-  --color-champagne: var(--color-champagne);
   --color-ivory: var(--color-ivory);
+  --color-sage: var(--color-sage);
   --color-card-bg: var(--color-card-bg);
-  --color-ornament-maroon: var(--color-ornament-maroon);
+  --color-ornament-green: var(--color-ornament-green);
   --font-display: var(--font-display);
   --font-body: var(--font-body);
 }
 
 @keyframes floatDown {
   0% { transform: translateY(-10vh) rotate(0deg); opacity: 0; }
-  10% { opacity: 0.75; }
-  90% { opacity: 0.75; }
+  10% { opacity: 0.7; }
+  90% { opacity: 0.7; }
   100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
 }
 
@@ -46,13 +46,18 @@
 }
 
 @keyframes pulseGlow {
-  0%, 100% { opacity: 0.55; filter: drop-shadow(0 0 10px rgba(201,168,76,0.35)); }
-  50% { opacity: 1; filter: drop-shadow(0 0 28px rgba(201,168,76,0.75)); }
+  0%, 100% { opacity: 0.5; filter: drop-shadow(0 0 10px rgba(212,175,106,0.3)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 28px rgba(212,175,106,0.7)); }
 }
 
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
 }
 
 .animate-float { animation: floatDown linear infinite; }
@@ -70,14 +75,14 @@
   background-image: url('/images/mughal-ceiling.png');
   background-size: cover;
   background-position: center;
-  opacity: 0.1;
+  opacity: 0.12;
   pointer-events: none;
 }
 
 body {
   font-family: var(--font-body);
   background-color: var(--color-bg-dark);
-  color: var(--color-champagne);
+  color: var(--color-ivory);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

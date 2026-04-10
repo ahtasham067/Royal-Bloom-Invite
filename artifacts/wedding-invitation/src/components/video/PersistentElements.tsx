@@ -4,26 +4,26 @@ export function PersistentElements() {
 
   return (
     <div className="absolute inset-0 pointer-events-none z-10 overflow-hidden">
-      {/* Deep maroon ambient radial gradient */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(107,15,26,0.6)_0%,rgba(15,3,6,0.97)_70%)]" />
-      {/* Warm gold chandelier warmth from above */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(201,168,76,0.12)_0%,transparent_55%)] animate-pulse-glow" />
+      {/* Deep green ambient radial gradient */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(26,71,49,0.55)_0%,rgba(9,21,16,0.95)_70%)]" />
+      {/* Subtle champagne gold warmth from center */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,106,0.08)_0%,transparent_60%)] animate-pulse-glow" />
 
-      {/* Frame border — double rule in gold */}
-      <div className="absolute border border-gold-primary/40" style={{ inset: '16px' }} />
+      {/* Frame border — double rule in champagne gold */}
+      <div className="absolute inset-4 border border-gold-primary/40" style={{ margin: '16px' }} />
       <div className="absolute border border-gold-primary/20" style={{ inset: '22px' }} />
 
-      {/* Petals — maroon, gold and champagne tones */}
+      {/* Petals — emerald green and champagne gold tones */}
       {petals.map((_, i) => {
         const left = (i * 5.3 + 2) % 100;
         const delay = (i * 0.73) % 10;
         const duration = 12 + (i * 1.1) % 10;
         const size = 10 + (i * 1.3) % 14;
         const color = i % 3 === 0
-          ? 'rgba(139,26,46,0.55)'
+          ? 'rgba(168,197,181,0.55)'
           : i % 3 === 1
-          ? 'rgba(201,168,76,0.45)'
-          : 'rgba(245,230,200,0.4)';
+          ? 'rgba(212,175,106,0.45)'
+          : 'rgba(45,106,79,0.5)';
         return (
           <div
             key={`petal-${i}`}
@@ -40,7 +40,7 @@ export function PersistentElements() {
         );
       })}
 
-      {/* Sparkles — warm gold */}
+      {/* Sparkles — champagne gold */}
       {sparkles.map((_, i) => {
         const left = (i * 3.37 + 1.2) % 100;
         const top = (i * 3.71 + 2.5) % 100;
@@ -53,8 +53,8 @@ export function PersistentElements() {
             style={{
               left: `${left}vw`,
               top: `${top}vh`,
-              backgroundColor: '#F0D080',
-              boxShadow: '0 0 8px 2px rgba(240,208,128,0.7)',
+              backgroundColor: '#EDD890',
+              boxShadow: '0 0 8px 2px rgba(237,216,144,0.7)',
               animationDelay: `${delay}s`,
               animationDuration: `${duration}s`,
             }}
