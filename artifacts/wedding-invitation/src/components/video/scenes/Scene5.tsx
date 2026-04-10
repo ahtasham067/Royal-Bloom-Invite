@@ -66,7 +66,7 @@ export function Scene5() {
               className="font-bold tracking-widest"
               style={{ color: "#1A4731" }}
             >
-              SUNDAY, 10 May 2026
+              SUNDAY, 10TH May 2026
             </p>
             <p className="text-sm mt-1" style={{ color: "#2D6A4F" }}>
               04:00 PM To 07:00 PM
