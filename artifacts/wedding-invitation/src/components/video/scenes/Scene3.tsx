@@ -1,12 +1,12 @@
-import { motion } from 'framer-motion';
-import { Divider } from '../Ornaments';
+import { motion } from "framer-motion";
+import { Divider } from "../Ornaments";
 
 export function Scene3() {
   return (
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0, filter: 'blur(20px)' }}
+      exit={{ opacity: 0, filter: "blur(20px)" }}
       transition={{ duration: 1 }}
       className="absolute inset-0 flex flex-col items-center justify-center z-20"
     >
@@ -17,20 +17,20 @@ export function Scene3() {
 
       {/* AYESHA — wipe from left */}
       <motion.div
-        initial={{ clipPath: 'inset(0 100% 0 0)' }}
-        animate={{ clipPath: 'inset(0 0% 0 0)' }}
+        initial={{ clipPath: "inset(0 100% 0 0)" }}
+        animate={{ clipPath: "inset(0 0% 0 0)" }}
         transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
       >
         <h1
           className="font-display text-7xl md:text-9xl font-light tracking-widest text-center"
           style={{
-            backgroundImage: 'linear-gradient(to bottom, #F5F0E8, #D4AF6A)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
+            backgroundImage: "linear-gradient(to bottom, #F5F0E8, #D4AF6A)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+            backgroundClip: "text",
           }}
         >
-          AYESHA
+          Ahtasham Naeem
         </h1>
       </motion.div>
 
@@ -38,29 +38,35 @@ export function Scene3() {
       <motion.div
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
-        transition={{ duration: 1, delay: 1, type: 'spring', stiffness: 300, damping: 20 }}
+        transition={{
+          duration: 1,
+          delay: 1,
+          type: "spring",
+          stiffness: 300,
+          damping: 20,
+        }}
         className="my-4 text-4xl md:text-6xl font-display"
-        style={{ color: '#D4AF6A' }}
+        style={{ color: "#D4AF6A" }}
       >
         &
       </motion.div>
 
       {/* ZUBAIR — wipe from right */}
       <motion.div
-        initial={{ clipPath: 'inset(0 0 0 100%)' }}
-        animate={{ clipPath: 'inset(0 0% 0 0)' }}
+        initial={{ clipPath: "inset(0 0 0 100%)" }}
+        animate={{ clipPath: "inset(0 0% 0 0)" }}
         transition={{ duration: 1.5, delay: 1.5, ease: [0.16, 1, 0.3, 1] }}
       >
         <h1
           className="font-display text-7xl md:text-9xl font-light tracking-widest text-center"
           style={{
-            backgroundImage: 'linear-gradient(to bottom, #F5F0E8, #D4AF6A)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
+            backgroundImage: "linear-gradient(to bottom, #F5F0E8, #D4AF6A)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+            backgroundClip: "text",
           }}
         >
-          ZUBAIR
+          Misbah Afzal
         </h1>
       </motion.div>
 

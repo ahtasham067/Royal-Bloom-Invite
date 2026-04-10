@@ -1,19 +1,19 @@
-import { motion } from 'framer-motion';
-import { Medallion, Divider } from '../Ornaments';
+import { motion } from "framer-motion";
+import { Medallion, Divider } from "../Ornaments";
 
 export function Scene7() {
   return (
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0, filter: 'blur(20px)' }}
+      exit={{ opacity: 0, filter: "blur(20px)" }}
       transition={{ duration: 1.5 }}
       className="absolute inset-0 flex items-center justify-center z-20"
     >
       {/* Watermark names */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
         <h1 className="font-display text-[15vw] leading-none whitespace-nowrap font-bold text-center text-gold-primary">
-          AYESHA & ZUBAIR
+          Ahtasham Naeem & Misbah Afzal
         </h1>
       </div>
 
@@ -36,17 +36,33 @@ export function Scene7() {
 
         <div className="space-y-4 font-body text-ivory/85 font-light tracking-wider">
           <p>RSVP by 15th April 2026</p>
-          <p className="text-xl" style={{ color: '#EDD890' }}>+92 300 1234567</p>
-          <p className="text-sm italic opacity-75 pt-4">For inquiries, kindly contact the family</p>
+          <p className="text-xl" style={{ color: "#EDD890" }}>
+            +92 302 5889452
+          </p>{" "}
+          <p className="text-xl" style={{ color: "#EDD890" }}>
+            +92 322 8734118
+          </p>
+          <p className="text-xl" style={{ color: "#EDD890" }}>
+            +92 321 6953795
+          </p>
+          <p className="text-sm italic opacity-75 pt-4">
+            For inquiries, kindly contact the family
+          </p>
         </div>
 
         {/* Emerald-gold gradient rule */}
         <div
           className="mt-16 w-full h-px"
-          style={{ background: 'linear-gradient(to right, transparent, #2D6A4F, #D4AF6A, #2D6A4F, transparent)' }}
+          style={{
+            background:
+              "linear-gradient(to right, transparent, #2D6A4F, #D4AF6A, #2D6A4F, transparent)",
+          }}
         />
 
-        <p className="mt-6 text-xs tracking-widest uppercase" style={{ color: 'rgba(212,175,106,0.55)' }}>
+        <p
+          className="mt-6 text-xs tracking-widest uppercase"
+          style={{ color: "rgba(212,175,106,0.55)" }}
+        >
           Kindly present this invitation at the venue
         </p>
       </motion.div>
