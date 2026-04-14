@@ -72,7 +72,7 @@ export function Scene6() {
               VENUE
             </p>
             <p className="text-sm mt-1" style={{ color: "#2D6A4F" }}>
-              Canal view Marquee, Gulshan E Noor, Sahiwal
+              Canal View Club, Gulshan-e-Noor, Sahiwal.
             </p>
           </motion.div>
 
