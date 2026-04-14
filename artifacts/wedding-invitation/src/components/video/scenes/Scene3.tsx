@@ -23,8 +23,8 @@ export function Scene3() {
         className="font-body text-center font-light leading-relaxed mb-6 md:mb-8 text-xs md:text-sm max-w-[85vw] md:max-w-[560px]"
         style={{ color: "rgba(245,240,232,0.72)", letterSpacing: "0.12em" }}
       >
-        Mr. and Mrs. Mirza Muhammad Naeem invite you to attend
-        the wedding ceremony of their beloved son.
+        <h4>Mr. and Mrs. Mirza Muhammad Naeem</h4> invite you to attend the
+        wedding ceremony of their beloved son.
       </motion.p>
 
       {/* AYESHA — wipe from left */}
@@ -34,7 +34,7 @@ export function Scene3() {
         transition={{ duration: 1.5, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
         className="w-full text-center"
       >
-        <h1
+        <h2
           className="font-display text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-light tracking-wide md:tracking-widest"
           style={{
             backgroundImage: "linear-gradient(to bottom, #F5F0E8, #D4AF6A)",
@@ -44,7 +44,7 @@ export function Scene3() {
           }}
         >
           Ahtasham Naeem
-        </h1>
+        </h2>
       </motion.div>
 
       {/* Ampersand */}

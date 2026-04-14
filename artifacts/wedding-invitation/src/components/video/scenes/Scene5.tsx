@@ -44,41 +44,37 @@ export function Scene5() {
 
         <Divider className="w-24 mx-auto text-gold-primary mb-8 relative" />
 
-        <div className="space-y-5 font-body text-lg relative">
+        <div className="space-y-6 font-body text-lg relative">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.9 }}
           >
-            <p className="font-bold tracking-widest" style={{ color: "#1A4731" }}>
-              SUNDAY, 10TH MAY 2026
+            <p
+              className="font-bold tracking-widest"
+              style={{ color: "#1A4731" }}
+            >
+              SUNDAY, 10TH May 2026
+            </p>
+            <p className="text-sm mt-1" style={{ color: "#2D6A4F" }}>
+              02:00 PM 06:00 PM
             </p>
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 1.1 }}
-            className="space-y-2"
+            transition={{ delay: 1.2 }}
           >
-            <div className="flex items-center justify-center gap-3">
-              <span className="text-xs tracking-[0.15em] uppercase font-semibold" style={{ color: "#9B7F3C" }}>
-                Sehra Bandi
-              </span>
-              <span className="h-px w-6 opacity-40" style={{ backgroundColor: "#1A4731" }} />
-              <span className="text-sm font-medium" style={{ color: "#2D6A4F" }}>
-                2:00 PM
-              </span>
-            </div>
-            <div className="flex items-center justify-center gap-3">
-              <span className="text-xs tracking-[0.15em] uppercase font-semibold" style={{ color: "#9B7F3C" }}>
-                Departure of Barat
-              </span>
-              <span className="h-px w-6 opacity-40" style={{ backgroundColor: "#1A4731" }} />
-              <span className="text-sm font-medium" style={{ color: "#2D6A4F" }}>
-                2:45 PM
-              </span>
-            </div>
+            <p
+              className="font-bold tracking-widest mt-6"
+              style={{ color: "#1A4731" }}
+            >
+              VENUE
+            </p>
+            <p className="text-sm mt-1" style={{ color: "#2D6A4F" }}>
+              Canal View Club, Gulshan-E-Noor, Sahiwal
+            </p>
           </motion.div>
         </div>
       </motion.div>
