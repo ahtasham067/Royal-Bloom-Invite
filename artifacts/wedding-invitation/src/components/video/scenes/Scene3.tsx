@@ -8,21 +8,34 @@ export function Scene3() {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, filter: "blur(20px)" }}
       transition={{ duration: 1 }}
-      className="absolute inset-0 flex flex-col items-center justify-center z-20"
+      className="absolute inset-0 flex flex-col items-center justify-center z-20 px-6 md:px-12"
     >
       {/* Chandelier light effect — gold bloom from top */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80vw] h-[55vh] bg-[radial-gradient(ellipse_at_top,rgba(212,175,106,0.2)_0%,transparent_70%)] pointer-events-none" />
       {/* Emerald ambient from below */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-[40vh] bg-[radial-gradient(ellipse_at_bottom,rgba(26,71,49,0.3)_0%,transparent_70%)] pointer-events-none" />
 
+      {/* Heading */}
+      <motion.p
+        initial={{ opacity: 0, y: -12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
+        className="font-body text-center font-light leading-relaxed mb-6 md:mb-8 text-xs md:text-sm max-w-[85vw] md:max-w-[560px]"
+        style={{ color: "rgba(245,240,232,0.72)", letterSpacing: "0.12em" }}
+      >
+        Mr. and Mrs. Mirza Muhammad Naeem invite you to attend
+        the wedding ceremony of their beloved son.
+      </motion.p>
+
       {/* AYESHA — wipe from left */}
       <motion.div
         initial={{ clipPath: "inset(0 100% 0 0)" }}
         animate={{ clipPath: "inset(0 0% 0 0)" }}
-        transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 1.5, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+        className="w-full text-center"
       >
         <h1
-          className="font-display text-7xl md:text-9xl font-light tracking-widest text-center"
+          className="font-display text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-light tracking-wide md:tracking-widest"
           style={{
             backgroundImage: "linear-gradient(to bottom, #F5F0E8, #D4AF6A)",
             WebkitBackgroundClip: "text",
@@ -34,31 +47,32 @@ export function Scene3() {
         </h1>
       </motion.div>
 
-      {/* Ampersand — emerald diamond shape ornament */}
+      {/* Ampersand */}
       <motion.div
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{
           duration: 1,
-          delay: 1,
+          delay: 1.2,
           type: "spring",
           stiffness: 300,
           damping: 20,
         }}
-        className="my-4 text-4xl md:text-6xl font-display"
+        className="my-2 md:my-4 text-3xl md:text-5xl lg:text-6xl font-display"
         style={{ color: "#D4AF6A" }}
       >
         &
       </motion.div>
 
-      {/* ZUBAIR — wipe from right */}
+      {/* MISBAH — wipe from right */}
       <motion.div
         initial={{ clipPath: "inset(0 0 0 100%)" }}
         animate={{ clipPath: "inset(0 0% 0 0)" }}
-        transition={{ duration: 1.5, delay: 1.5, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 1.5, delay: 1.7, ease: [0.16, 1, 0.3, 1] }}
+        className="w-full text-center"
       >
         <h1
-          className="font-display text-7xl md:text-9xl font-light tracking-widest text-center"
+          className="font-display text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-light tracking-wide md:tracking-widest"
           style={{
             backgroundImage: "linear-gradient(to bottom, #F5F0E8, #D4AF6A)",
             WebkitBackgroundClip: "text",
@@ -73,11 +87,11 @@ export function Scene3() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 3 }}
-        className="mt-12 text-center"
+        transition={{ duration: 1, delay: 3.2 }}
+        className="mt-6 md:mt-10 text-center w-full"
       >
-        <Divider className="w-64 mx-auto text-gold-primary mb-6" />
-        <p className="font-body text-ivory/80 tracking-[0.3em] uppercase text-sm md:text-lg font-light">
+        <Divider className="w-48 md:w-64 mx-auto text-gold-primary mb-4 md:mb-6" />
+        <p className="font-body text-ivory/80 tracking-[0.2em] md:tracking-[0.3em] uppercase text-xs md:text-base font-light">
           Request the honour of your presence
         </p>
       </motion.div>
