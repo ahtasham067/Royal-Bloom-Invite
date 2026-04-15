@@ -61,7 +61,7 @@ export function Scene3() {
         className="my-2 md:my-4 text-3xl md:text-5xl lg:text-6xl font-display"
         style={{ color: "#D4AF6A" }}
       >
-        &
+        with
       </motion.div>
 
       {/* MISBAH — wipe from right */}
