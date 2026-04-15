@@ -14,7 +14,7 @@ export function Scene5() {
         initial={{ scale: 0.9, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-        className="relative w-[80vw] max-w-[700px] rounded-[40px] shadow-2xl p-12 text-center"
+        className="relative w-[88vw] max-w-[700px] rounded-[36px] shadow-2xl px-6 py-8 md:px-12 md:py-12 text-center"
         style={{
           background:
             "linear-gradient(135deg, #F5F0E8 0%, #EAF0EC 60%, #F5F0E8 100%)",
@@ -23,11 +23,11 @@ export function Scene5() {
         }}
       >
         <div
-          className="absolute inset-3 rounded-[32px]"
+          className="absolute inset-3 rounded-[28px]"
           style={{ border: "1.5px solid rgba(26,71,49,0.2)" }}
         />
         <div
-          className="absolute inset-5 rounded-[28px]"
+          className="absolute inset-5 rounded-[24px]"
           style={{ border: "1px solid rgba(212,175,106,0.3)" }}
         />
         <div className="absolute inset-0 texture-overlay opacity-20" />
@@ -36,21 +36,24 @@ export function Scene5() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
-          className="font-display text-5xl md:text-6xl mb-6 mt-4 relative"
+          className="font-display text-4xl md:text-6xl mb-4 mt-2 relative tracking-widest"
           style={{ color: "#1A4731" }}
         >
           BARAT
         </motion.h2>
 
-        <Divider className="w-24 mx-auto text-gold-primary mb-8 relative" />
+        <Divider className="w-20 mx-auto text-gold-primary mb-5 md:mb-7 relative" />
 
-        <div className="space-y-5 font-body text-lg relative">
+        <div className="space-y-3 md:space-y-5 font-body relative">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.9 }}
           >
-            <p className="font-bold tracking-widest" style={{ color: "#1A4731" }}>
+            <p
+              className="text-sm md:text-base font-bold tracking-widest"
+              style={{ color: "#1A4731" }}
+            >
               SUNDAY, 10TH MAY 2026
             </p>
           </motion.div>
@@ -61,21 +64,42 @@ export function Scene5() {
             transition={{ delay: 1.1 }}
             className="space-y-2"
           >
-            <div className="flex items-center justify-center gap-3">
-              <span className="text-xs tracking-[0.15em] uppercase font-semibold" style={{ color: "#9B7F3C" }}>
+            {/* Sehra Bandi — single row */}
+            <div className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1">
+              <span
+                className="text-xs tracking-[0.12em] uppercase font-semibold"
+                style={{ color: "#9B7F3C" }}
+              >
                 Sehra Bandi
               </span>
-              <span className="h-px w-6 opacity-40" style={{ backgroundColor: "#1A4731" }} />
-              <span className="text-sm font-medium" style={{ color: "#2D6A4F" }}>
+              <span
+                className="hidden sm:inline h-px w-5 opacity-40"
+                style={{ backgroundColor: "#1A4731" }}
+              />
+              <span
+                className="text-sm md:text-base font-medium"
+                style={{ color: "#2D6A4F" }}
+              >
                 2:00 PM
               </span>
             </div>
-            <div className="flex items-center justify-center gap-3">
-              <span className="text-xs tracking-[0.15em] uppercase font-semibold" style={{ color: "#9B7F3C" }}>
+
+            {/* Departure — single row */}
+            <div className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1">
+              <span
+                className="text-xs tracking-[0.12em] uppercase font-semibold"
+                style={{ color: "#9B7F3C" }}
+              >
                 Departure of Barat
               </span>
-              <span className="h-px w-6 opacity-40" style={{ backgroundColor: "#1A4731" }} />
-              <span className="text-sm font-medium" style={{ color: "#2D6A4F" }}>
+              <span
+                className="hidden sm:inline h-px w-5 opacity-40"
+                style={{ backgroundColor: "#1A4731" }}
+              />
+              <span
+                className="text-sm md:text-base font-medium"
+                style={{ color: "#2D6A4F" }}
+              >
                 2:45 PM
               </span>
             </div>

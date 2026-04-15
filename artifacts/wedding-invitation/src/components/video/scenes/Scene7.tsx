@@ -24,24 +24,24 @@ export function Scene7() {
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1.5, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-        className="relative w-[90vw] max-w-[800px] py-16 px-8 text-center"
+        className="relative w-[90vw] max-w-[800px] py-8 px-5 md:py-16 md:px-8 text-center"
       >
-        <Medallion className="w-16 h-16 mx-auto text-gold-primary mb-8 animate-pulse-glow" />
+        <Medallion className="w-12 h-12 md:w-16 md:h-16 mx-auto text-gold-primary mb-5 md:mb-8 animate-pulse-glow" />
 
-        <h2 className="font-body tracking-[0.3em] text-xl md:text-2xl text-ivory/90 font-light mb-8 uppercase">
+        <h2 className="font-body tracking-[0.25em] md:tracking-[0.3em] text-base md:text-2xl text-ivory/90 font-light mb-5 md:mb-8 uppercase">
           We await your gracious presence
         </h2>
 
-        <Divider className="w-full max-w-md mx-auto text-gold-primary mb-10" />
+        <Divider className="w-full max-w-xs md:max-w-md mx-auto text-gold-primary mb-6 md:mb-10" />
 
-        <div className="space-y-5 font-body text-ivory/85 font-light tracking-wider">
-          <p>RSVP by 15th April 2026</p>
+        <div className="space-y-4 md:space-y-5 font-body text-ivory/85 font-light tracking-wider">
+          <p className="text-sm md:text-base">RSVP by 15th April 2026</p>
 
           <div className="space-y-3 pt-1">
             {/* Kashif Rafique — 03216953795 (first) */}
-            <div className="flex items-center justify-center gap-3">
+            <div className="flex items-center justify-center flex-wrap gap-x-2 gap-y-1">
               <span
-                className="text-xs md:text-sm tracking-[0.15em] uppercase"
+                className="text-xs md:text-sm tracking-[0.12em] uppercase"
                 style={{ color: "rgba(245,240,232,0.65)" }}
               >
                 Kashif Rafique
@@ -50,15 +50,15 @@ export function Scene7() {
                 className="h-px w-4 opacity-40"
                 style={{ backgroundColor: "#D4AF6A", display: "inline-block" }}
               />
-              <span className="text-base md:text-lg" style={{ color: "#EDD890" }}>
+              <span className="text-sm md:text-lg" style={{ color: "#EDD890" }}>
                 +92 321 6953795
               </span>
             </div>
 
             {/* Ikram Naeem — 03228734118 (second) */}
-            <div className="flex items-center justify-center gap-3">
+            <div className="flex items-center justify-center flex-wrap gap-x-2 gap-y-1">
               <span
-                className="text-xs md:text-sm tracking-[0.15em] uppercase"
+                className="text-xs md:text-sm tracking-[0.12em] uppercase"
                 style={{ color: "rgba(245,240,232,0.65)" }}
               >
                 Ikram Naeem
@@ -67,32 +67,25 @@ export function Scene7() {
                 className="h-px w-4 opacity-40"
                 style={{ backgroundColor: "#D4AF6A", display: "inline-block" }}
               />
-              <span className="text-base md:text-lg" style={{ color: "#EDD890" }}>
+              <span className="text-sm md:text-lg" style={{ color: "#EDD890" }}>
                 +92 322 8734118
               </span>
             </div>
           </div>
 
-          <p className="text-sm italic opacity-75 pt-2">
+          <p className="text-xs md:text-sm italic opacity-75 pt-1">
             For inquiries, kindly contact the family
           </p>
         </div>
 
         {/* Emerald-gold gradient rule */}
         <div
-          className="mt-16 w-full h-px"
+          className="mt-8 md:mt-16 w-full h-px"
           style={{
             background:
               "linear-gradient(to right, transparent, #2D6A4F, #D4AF6A, #2D6A4F, transparent)",
           }}
         />
-
-        <p
-          className="mt-6 text-xs tracking-widest uppercase"
-          style={{ color: "rgba(212,175,106,0.55)" }}
-        >
-          Kindly present this invitation at the venue
-        </p>
       </motion.div>
     </motion.div>
   );
