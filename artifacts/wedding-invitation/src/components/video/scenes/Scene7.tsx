@@ -13,7 +13,7 @@ export function Scene7() {
       {/* Watermark names */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
         <h1 className="font-display text-[15vw] leading-none whitespace-nowrap font-bold text-center text-gold-primary">
-          Ahtasham Naeem & Misbah Afzal
+          Ahtasham Naeem with Misbah Afzal
         </h1>
       </div>
 
@@ -34,18 +34,46 @@ export function Scene7() {
 
         <Divider className="w-full max-w-md mx-auto text-gold-primary mb-10" />
 
-        <div className="space-y-4 font-body text-ivory/85 font-light tracking-wider">
+        <div className="space-y-5 font-body text-ivory/85 font-light tracking-wider">
           <p>RSVP by 15th April 2026</p>
-          <p className="text-xl" style={{ color: "#EDD890" }}>
-            +92 302 5889452
-          </p>{" "}
-          <p className="text-xl" style={{ color: "#EDD890" }}>
-            +92 322 8734118
-          </p>
-          <p className="text-xl" style={{ color: "#EDD890" }}>
-            +92 321 6953795
-          </p>
-          <p className="text-sm italic opacity-75 pt-4">
+
+          <div className="space-y-3 pt-1">
+            {/* Kashif Rafique — 03216953795 (first) */}
+            <div className="flex items-center justify-center gap-3">
+              <span
+                className="text-xs md:text-sm tracking-[0.15em] uppercase"
+                style={{ color: "rgba(245,240,232,0.65)" }}
+              >
+                Kashif Rafique
+              </span>
+              <span
+                className="h-px w-4 opacity-40"
+                style={{ backgroundColor: "#D4AF6A", display: "inline-block" }}
+              />
+              <span className="text-base md:text-lg" style={{ color: "#EDD890" }}>
+                +92 321 6953795
+              </span>
+            </div>
+
+            {/* Ikram Naeem — 03228734118 (second) */}
+            <div className="flex items-center justify-center gap-3">
+              <span
+                className="text-xs md:text-sm tracking-[0.15em] uppercase"
+                style={{ color: "rgba(245,240,232,0.65)" }}
+              >
+                Ikram Naeem
+              </span>
+              <span
+                className="h-px w-4 opacity-40"
+                style={{ backgroundColor: "#D4AF6A", display: "inline-block" }}
+              />
+              <span className="text-base md:text-lg" style={{ color: "#EDD890" }}>
+                +92 322 8734118
+              </span>
+            </div>
+          </div>
+
+          <p className="text-sm italic opacity-75 pt-2">
             For inquiries, kindly contact the family
           </p>
         </div>
