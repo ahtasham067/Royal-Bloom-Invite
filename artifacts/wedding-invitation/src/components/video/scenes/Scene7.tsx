@@ -10,13 +10,6 @@ export function Scene7() {
       transition={{ duration: 1.5 }}
       className="absolute inset-0 flex items-center justify-center z-20"
     >
-      {/* Watermark names */}
-      <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
-        <h1 className="font-display text-[15vw] leading-none whitespace-nowrap font-bold text-center text-gold-primary">
-          Ahtasham Naeem with Misbah Afzal
-        </h1>
-      </div>
-
       {/* Emerald ambient glow */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,71,49,0.4)_0%,transparent_65%)] pointer-events-none" />
 
@@ -35,8 +28,6 @@ export function Scene7() {
         <Divider className="w-full max-w-xs md:max-w-md mx-auto text-gold-primary mb-6 md:mb-10" />
 
         <div className="space-y-4 md:space-y-5 font-body text-ivory/85 font-light tracking-wider">
-          <p className="text-sm md:text-base">RSVP by 15th April 2026</p>
-
           <div className="space-y-3 pt-1">
             {/* Kashif Rafique — 03216953795 (first) */}
             <div className="flex items-center justify-center flex-wrap gap-x-2 gap-y-1">
