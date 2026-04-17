@@ -8,11 +8,11 @@ import { Scene6 } from './scenes/Scene6';
 import { Scene7 } from './scenes/Scene7';
 
 const SCENE_DURATIONS = {
-  prelude: 4500,
-  names: 5000,
-  barat: 4000,
-  walima: 4000,
-  finale: 5000,
+  prelude: 7000,
+  names: 9000,
+  barat: 8000,
+  walima: 9000,
+  finale: 10000,
 };
 
 export default function VideoTemplate() {
