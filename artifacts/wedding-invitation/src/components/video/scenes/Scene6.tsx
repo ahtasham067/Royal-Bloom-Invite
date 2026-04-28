@@ -61,7 +61,7 @@ export function Scene6() {
               style={{ backgroundColor: "#9B7F3C" }}
             />
             <p className="text-sm md:text-base" style={{ color: "#2D6A4F" }}>
-              6:30 PM – 9:30 PM
+              6:00 PM – 9:00 PM
             </p>
           </motion.div>
 
