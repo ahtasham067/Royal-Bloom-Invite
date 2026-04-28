@@ -80,7 +80,7 @@ export function Scene5() {
                 className="text-sm md:text-base font-medium"
                 style={{ color: "#2D6A4F" }}
               >
-                2:00 PM
+                11:30 AM
               </span>
             </div>
 
@@ -100,7 +100,7 @@ export function Scene5() {
                 className="text-sm md:text-base font-medium"
                 style={{ color: "#2D6A4F" }}
               >
-                2:45 PM
+                12:00 PM
               </span>
             </div>
           </motion.div>
