@@ -1,21 +1,24 @@
 import { motion } from "framer-motion";
 import { Medallion, Divider } from "../Ornaments";
 
+const viewport = { once: true, amount: 0.4 } as const;
+
 export function Scene7() {
   return (
-    <motion.div
+    <motion.section
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0, filter: "blur(20px)" }}
+      whileInView={{ opacity: 1 }}
+      viewport={viewport}
       transition={{ duration: 1.5 }}
-      className="absolute inset-0 flex items-center justify-center z-20"
+      className="relative w-full h-screen snap-start snap-always flex items-center justify-center z-20"
     >
       {/* Emerald ambient glow */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(26,71,49,0.4)_0%,transparent_65%)] pointer-events-none" />
 
       <motion.div
         initial={{ y: 50, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
+        whileInView={{ y: 0, opacity: 1 }}
+        viewport={viewport}
         transition={{ duration: 1.5, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
         className="relative w-[90vw] max-w-[800px] py-8 px-5 md:py-16 md:px-8 text-center"
       >
@@ -78,6 +81,6 @@ export function Scene7() {
           }}
         />
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 }

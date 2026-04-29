@@ -3,7 +3,7 @@ export function PersistentElements() {
   const sparkles = Array.from({ length: 30 });
 
   return (
-    <div className="absolute inset-0 pointer-events-none z-10 overflow-hidden">
+    <div className="fixed inset-0 pointer-events-none z-10 overflow-hidden">
       {/* Deep green ambient radial gradient */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(26,71,49,0.55)_0%,rgba(9,21,16,0.95)_70%)]" />
       {/* Subtle champagne gold warmth from center */}

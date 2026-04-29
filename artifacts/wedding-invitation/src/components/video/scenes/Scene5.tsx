@@ -1,18 +1,21 @@
 import { motion } from "framer-motion";
 import { Divider } from "../Ornaments";
 
+const viewport = { once: true, amount: 0.4 } as const;
+
 export function Scene5() {
   return (
-    <motion.div
+    <motion.section
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0, scale: 1.1 }}
+      whileInView={{ opacity: 1 }}
+      viewport={viewport}
       transition={{ duration: 0.8 }}
-      className="absolute inset-0 flex items-center justify-center z-20"
+      className="relative w-full h-screen snap-start snap-always flex items-center justify-center z-20"
     >
       <motion.div
         initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
+        whileInView={{ scale: 1, opacity: 1 }}
+        viewport={viewport}
         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
         className="relative w-[88vw] max-w-[700px] rounded-[36px] shadow-2xl px-6 py-8 md:px-12 md:py-12 text-center"
         style={{
@@ -34,7 +37,8 @@ export function Scene5() {
 
         <motion.h2
           initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={viewport}
           transition={{ delay: 0.5, duration: 1 }}
           className="font-display text-4xl md:text-6xl mb-4 mt-2 relative tracking-widest"
           style={{ color: "#1A4731" }}
@@ -47,7 +51,8 @@ export function Scene5() {
         <div className="space-y-3 md:space-y-5 font-body relative">
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={viewport}
             transition={{ delay: 0.9 }}
           >
             <p
@@ -60,7 +65,8 @@ export function Scene5() {
 
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={viewport}
             transition={{ delay: 1.1 }}
             className="space-y-2"
           >
@@ -106,6 +112,6 @@ export function Scene5() {
           </motion.div>
         </div>
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 }
