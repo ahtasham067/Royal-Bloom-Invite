@@ -1,4 +1,6 @@
+import React from "react";
 import { motion } from "framer-motion";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { Divider } from "../Ornaments";
 
 const viewport = { once: true, amount: 0.4 } as const;
@@ -69,13 +71,13 @@ export function Scene6() {
             </p>
           </motion.div>
 
-          {/* Venue — single row */}
+          {/* Venue — stacked: label + address + CTA pill */}
           <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={viewport}
             transition={{ delay: 1.2 }}
-            className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1"
+            className="flex flex-col items-center gap-y-1"
           >
             <p
               className="text-xs tracking-[0.15em] uppercase font-semibold"
@@ -83,13 +85,49 @@ export function Scene6() {
             >
               VENUE
             </p>
-            <span
-              className="hidden sm:inline h-px w-4 opacity-40"
-              style={{ backgroundColor: "#1A4731" }}
-            />
-            <p className="text-sm md:text-base" style={{ color: "#2D6A4F" }}>
+            <p
+              className="text-sm md:text-base"
+              style={{ color: "#2D6A4F" }}
+            >
               Canal View Club, Gulshan-e-Noor, Sahiwal.
             </p>
+            <a
+              href="https://maps.app.goo.gl/CnRqzqppjujGfmqn7?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Canal View Club on Google Maps (opens in new tab)"
+              className="inline-flex items-center gap-2 rounded-full px-4 py-2 mt-2 text-[11px] md:text-xs tracking-[0.2em] uppercase font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-primary focus-visible:ring-offset-2"
+              style={{
+                color: "#1A4731",
+                border: "1px solid rgba(212,175,106,0.5)",
+                backgroundColor: "transparent",
+              }}
+              onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {
+                const el = e.currentTarget;
+                el.style.borderColor = "rgba(212,175,106,1)";
+                el.style.backgroundColor = "rgba(212,175,106,0.1)";
+              }}
+              onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {
+                const el = e.currentTarget;
+                el.style.borderColor = "rgba(212,175,106,0.5)";
+                el.style.backgroundColor = "transparent";
+              }}
+            >
+              <MapPin
+                size={14}
+                strokeWidth={1.75}
+                className="text-gold-primary shrink-0"
+                aria-hidden="true"
+              />
+              View on Google Maps
+              <ArrowUpRight
+                size={12}
+                strokeWidth={2}
+                className="shrink-0 opacity-60"
+                style={{ color: "#2D6A4F" }}
+                aria-hidden="true"
+              />
+            </a>
           </motion.div>
 
           {/* Hosted by */}
