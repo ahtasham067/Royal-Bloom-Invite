@@ -1,14 +1,16 @@
 import { motion } from "framer-motion";
 import { Divider } from "../Ornaments";
 
+const viewport = { once: true, amount: 0.4 } as const;
+
 export function Scene3() {
   return (
-    <motion.div
+    <motion.section
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0, filter: "blur(20px)" }}
+      whileInView={{ opacity: 1 }}
+      viewport={viewport}
       transition={{ duration: 1 }}
-      className="absolute inset-0 flex flex-col items-center justify-center z-20 px-6 md:px-12"
+      className="relative w-full h-screen snap-start snap-always flex flex-col items-center justify-center z-20 px-6 md:px-12"
     >
       {/* Chandelier light effect — gold bloom from top */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80vw] h-[55vh] bg-[radial-gradient(ellipse_at_top,rgba(212,175,106,0.2)_0%,transparent_70%)] pointer-events-none" />
@@ -18,7 +20,8 @@ export function Scene3() {
       {/* Heading */}
       <motion.p
         initial={{ opacity: 0, y: -12 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={viewport}
         transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
         className="font-body text-center leading-relaxed mb-6 md:mb-8 text-sm md:text-base max-w-[85vw] md:max-w-[580px]"
         style={{ color: "rgba(245,240,232,0.88)", letterSpacing: "0.08em" }}
@@ -27,10 +30,11 @@ export function Scene3() {
         {" "}invite you to attend the wedding ceremony of their beloved son.
       </motion.p>
 
-      {/* AYESHA — wipe from left */}
+      {/* AYESHA — slide from left */}
       <motion.div
-        initial={{ clipPath: "inset(0 100% 0 0)" }}
-        animate={{ clipPath: "inset(0 0% 0 0)" }}
+        initial={{ opacity: 0, x: -50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={viewport}
         transition={{ duration: 1.5, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
         className="w-full text-center"
       >
@@ -50,7 +54,8 @@ export function Scene3() {
       {/* Ampersand */}
       <motion.div
         initial={{ scale: 0, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
+        whileInView={{ scale: 1, opacity: 1 }}
+        viewport={viewport}
         transition={{
           duration: 1,
           delay: 1.2,
@@ -64,10 +69,11 @@ export function Scene3() {
         with
       </motion.div>
 
-      {/* MISBAH — wipe from right */}
+      {/* MISBAH — slide from right */}
       <motion.div
-        initial={{ clipPath: "inset(0 0 0 100%)" }}
-        animate={{ clipPath: "inset(0 0% 0 0)" }}
+        initial={{ opacity: 0, x: 50 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={viewport}
         transition={{ duration: 1.5, delay: 1.7, ease: [0.16, 1, 0.3, 1] }}
         className="w-full text-center"
       >
@@ -86,7 +92,8 @@ export function Scene3() {
 
       <motion.div
         initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={viewport}
         transition={{ duration: 1, delay: 3.2 }}
         className="mt-6 md:mt-10 text-center w-full"
       >
@@ -95,6 +102,6 @@ export function Scene3() {
           Request the honour of your presence
         </p>
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 }

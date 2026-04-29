@@ -1,14 +1,18 @@
+import React from "react";
 import { motion } from "framer-motion";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { Divider } from "../Ornaments";
+
+const viewport = { once: true, amount: 0.4 } as const;
 
 export function Scene6() {
   return (
-    <motion.div
+    <motion.section
       initial={{ opacity: 0, x: 100 }}
-      animate={{ opacity: 1, x: 0 }}
-      exit={{ opacity: 0, x: -100 }}
+      whileInView={{ opacity: 1, x: 0 }}
+      viewport={viewport}
       transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-      className="absolute inset-0 flex items-center justify-center z-20"
+      className="relative w-full h-screen snap-start snap-always flex items-center justify-center z-20"
     >
       <motion.div
         className="relative w-[88vw] max-w-[700px] rounded-[36px] shadow-2xl px-6 py-8 md:px-12 md:py-12 text-center"
@@ -31,7 +35,8 @@ export function Scene6() {
 
         <motion.h2
           initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={viewport}
           transition={{ delay: 0.5, duration: 1 }}
           className="font-display text-4xl md:text-6xl mb-4 mt-2 relative tracking-widest"
           style={{ color: "#1A4731" }}
@@ -46,7 +51,8 @@ export function Scene6() {
           {/* Date — single row */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={viewport}
             transition={{ delay: 0.9 }}
             className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1"
           >
@@ -65,12 +71,13 @@ export function Scene6() {
             </p>
           </motion.div>
 
-          {/* Venue — single row */}
+          {/* Venue — stacked: label + address + CTA pill */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={viewport}
             transition={{ delay: 1.2 }}
-            className="flex items-center justify-center flex-wrap gap-x-3 gap-y-1"
+            className="flex flex-col items-center gap-y-1"
           >
             <p
               className="text-xs tracking-[0.15em] uppercase font-semibold"
@@ -78,19 +85,56 @@ export function Scene6() {
             >
               VENUE
             </p>
-            <span
-              className="hidden sm:inline h-px w-4 opacity-40"
-              style={{ backgroundColor: "#1A4731" }}
-            />
-            <p className="text-sm md:text-base" style={{ color: "#2D6A4F" }}>
+            <p
+              className="text-sm md:text-base"
+              style={{ color: "#2D6A4F" }}
+            >
               Canal View Club, Gulshan-e-Noor, Sahiwal.
             </p>
+            <a
+              href="https://maps.app.goo.gl/CnRqzqppjujGfmqn7?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Canal View Club on Google Maps (opens in new tab)"
+              className="inline-flex items-center gap-2 rounded-full px-4 py-2 mt-2 text-[11px] md:text-xs tracking-[0.2em] uppercase font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-primary focus-visible:ring-offset-2"
+              style={{
+                color: "#1A4731",
+                border: "1px solid rgba(212,175,106,0.5)",
+                backgroundColor: "transparent",
+              }}
+              onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {
+                const el = e.currentTarget;
+                el.style.borderColor = "rgba(212,175,106,1)";
+                el.style.backgroundColor = "rgba(212,175,106,0.1)";
+              }}
+              onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {
+                const el = e.currentTarget;
+                el.style.borderColor = "rgba(212,175,106,0.5)";
+                el.style.backgroundColor = "transparent";
+              }}
+            >
+              <MapPin
+                size={14}
+                strokeWidth={1.75}
+                className="text-gold-primary shrink-0"
+                aria-hidden="true"
+              />
+              View on Google Maps
+              <ArrowUpRight
+                size={12}
+                strokeWidth={2}
+                className="shrink-0 opacity-60"
+                style={{ color: "#2D6A4F" }}
+                aria-hidden="true"
+              />
+            </a>
           </motion.div>
 
           {/* Hosted by */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
+            whileInView={{ opacity: 1 }}
+            viewport={viewport}
             transition={{ delay: 1.5 }}
             className="pt-1"
           >
@@ -109,6 +153,6 @@ export function Scene6() {
           </motion.div>
         </div>
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 }
